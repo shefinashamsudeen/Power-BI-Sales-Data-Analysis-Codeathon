@@ -37,13 +37,6 @@ Created the following charts:
 - Created a calculated column to find the Profit Cost Difference.
 - Created a measure to calculate Total Profit.
 
-## 4. Dashboard Formatting
-
-- Added a dashboard title.
-- Applied a light blue background.
-- Formatted chart backgrounds.
-- Adjusted chart sizes and text for better readability.
-
 ## Conclusion
 
 This project provided practical experience in data cleaning, data transformation, data visualization, and DAX calculations using Power BI.
